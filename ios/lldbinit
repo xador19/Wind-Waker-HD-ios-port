@@ -1,0 +1,6 @@
+# Xcode's debugger for the iOS app (the wwhd scheme points here, ios/build.sh): texture write tracking
+# (runtime/src/write_watch.cpp) write-protects guest pages and handles the faults itself, so LLDB must
+# pass them to the app instead of stopping on every one
+settings set platform.plugin.darwin.ignored-exceptions EXC_BAD_ACCESS
+process handle SIGBUS --notify false --pass true --stop false
+process handle SIGSEGV --notify false --pass true --stop false

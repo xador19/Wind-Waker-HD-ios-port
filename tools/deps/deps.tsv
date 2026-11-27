@@ -1,0 +1,17 @@
+# SPDX-License-Identifier: MPL-2.0
+# Every file the build downloads: name<TAB>sha256<TAB>official URL. Each is pinned to an exact version or
+# commit and checked against its SHA-256, whether it comes from the deps archive (deps/, made by
+# tools/deps/make_deps_archive.sh) or from the URL. Read by tools/deps/fetch.sh, cmake/Deps.cmake and
+# tools/android/prepare_python.py (keep the names in step with them).
+moltenvk-1.4.2-ios.tar	b5d947b1660e6e9fed40b9cd2387e160aaab9e80b775c0cef7e14059405178c1	https://github.com/KhronosGroup/MoltenVK/releases/download/v1.4.2/MoltenVK-ios.tar
+sdl3-3.4.18.tar.gz	9c75cf16330322c217dedd2e0609f1124f1b54b8633e763467b4684d0f4334a3	https://github.com/libsdl-org/SDL/releases/download/release-3.4.18/SDL3-3.4.18.tar.gz
+glslang-16.0.0.tar.gz	172385478520335147d3b03a1587424af0935398184095f24beab128a254ecc7	https://github.com/KhronosGroup/glslang/archive/refs/tags/16.0.0.tar.gz
+zlib-1.3.1.tar.gz	17e88863f3600672ab49182f217281b6fc4d3c762bde361935e436a95214d05c	https://github.com/madler/zlib/archive/refs/tags/v1.3.1.tar.gz
+lz4-1.10.0.tar.gz	537512904744b35e232912055ccf8ec66d768639ff3abe5788d90d792ec5f48b	https://github.com/lz4/lz4/archive/refs/tags/v1.10.0.tar.gz
+zstd-1.5.7.tar.gz	eb33e51f49a15e023950cd7825ca74a4a2b43db8354825ac24fc1b7ee09e6fa3	https://github.com/facebook/zstd/releases/download/v1.5.7/zstd-1.5.7.tar.gz
+openxr-sdk-1.1.63.tar.gz	5b8dac0608f49498fe8e95f562fe6bcf0bc781e561f137348a8c251d06a88b6f	https://github.com/KhronosGroup/OpenXR-SDK/archive/refs/tags/release-1.1.63.tar.gz
+cgltf-1.15.tar.gz	84e352092e5cd6aab7f66de62ddb66beb5e6f18d412ca9d12950d7a55bfef25a	https://github.com/jkuhlmann/cgltf/archive/refs/tags/v1.15.tar.gz
+libadrenotools-8fae8ce2.tar.gz	ceffce971676d4cfdf348a082df06fc92a1dca6d95bea892a480d63f200961cb	https://github.com/bylaws/libadrenotools/archive/8fae8ce254dfc1344527e05301e43f37dea2df80.tar.gz
+liblinkernsbypass-aa397589.tar.gz	da1128c8aa771c4d24766b53a47822d0717baa5c536ca8491220402942b80638	https://github.com/bylaws/liblinkernsbypass/archive/aa3975893d83ef1bc84c321ec60c65fbf1287887.tar.gz
+python-3.14.8-aarch64-linux-android.tar.gz	11324313957da3736f44e90257304d288864321a4dd376ed0cc35a54eacf9a33	https://www.python.org/ftp/python/3.14.8/python-3.14.8-aarch64-linux-android.tar.gz
+python-3.14.8-x86_64-linux-android.tar.gz	58eb3b2d76ef57e076985a0a6b093cf08906d65ea4ab78cccc6d894d4250c972	https://www.python.org/ftp/python/3.14.8/python-3.14.8-x86_64-linux-android.tar.gz

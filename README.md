@@ -48,8 +48,9 @@ Mac, while building: libraries pinned to exact versions and checked against thei
 - **Your own copy** of The Wind Waker HD, **USA or Europe, version 0** (the disc or eShop release, without the update),
   as a Cemu archive (`.wua`), a disc image (`.wud`/`.wux` with its keys) or an extracted folder. The script checks it.
 - **An iPhone on iOS 17 or later** with an A12 chip or newer. A recent iPhone is recommended.
-- **A paid Apple developer account.** The app needs two capabilities that free Apple IDs can't grant: *extended virtual
-  addressing* (the game's 4 GB of memory) and the *increased memory limit*. See [Known issues](#known-issues).
+- **An Apple account to sign it with.** A paid developer account is the tested way. The app asks for two capabilities,
+  *extended virtual addressing* (the game's 4 GB of memory) and the *increased memory limit*; whether a free Apple ID
+  with a sideloading tool (Sideloadly, AltStore, SideStore) gets them hasn't been tested. See [Known issues](#known-issues).
 
 ## Quick start
 
@@ -60,7 +61,7 @@ brew install cmake ninja
 
 That builds `dist/WindWakerHD.ipa`. The first run takes 30-60 minutes; later runs are much faster. Then:
 
-1. Install the `.ipa` (or sign and install it with Xcode, see BUILDING.md) with your paid developer account.
+1. Sideload the `.ipa` (Sideloadly, AltStore, SideStore), or sign and install it with Xcode (see BUILDING.md).
 2. Copy the extracted game onto the phone: Finder → your iPhone → **Files** → **Wind Waker HD**, as a folder named
    `game`.
 3. Open Wind Waker HD.
@@ -82,9 +83,10 @@ troubleshooting. Coders who want to change the port: see **[docs/DEVELOPING.md](
 - **The game's memory is placed at a fixed address** (480 GB into the app's address space) that was measured on that
   phone. If another iPhone or a later iOS lays out memory differently, the app shows a black screen at start and its
   log (`captures/wwhd.log`) says `cannot reserve guest address space`.
-- **A free Apple ID won't work**, as far as Claude knows: without *extended virtual addressing* the app can't reserve
-  its memory. Installing the unsigned `.ipa` with Sideloadly or AltStore was **not tested**. Whether they pass these
-  capabilities on with a paid account is unknown. Signing in Xcode with a paid account (BUILDING.md) is the tested way.
+- **Sideloading the `.ipa` hasn't been tested**, with a free Apple ID or a paid one. The app needs *extended virtual
+  addressing* to reserve its memory; whether a sideloading tool passes it on, and whether a free Apple ID can have it,
+  is unknown. If it's missing, the app shows a black screen and closes. Signing in Xcode with a paid developer account
+  (BUILDING.md) is the tested way. If sideloading works for you, an issue saying so would help others.
 - **120 fps at 2× resolution** dips in busy scenes (the GPU is at its limit). 1.5× or dynamic resolution helps.
 - **The phone gets warm** at 2× and 60/120 fps. 1.5× and 40 or 60 fps run much cooler.
 - **Code mods**, the online mod list, the story system and the world editor's tool interface aren't available on iOS

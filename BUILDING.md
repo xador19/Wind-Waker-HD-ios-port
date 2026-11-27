@@ -5,7 +5,8 @@ commands. Everything else is clicking.
 
 **Before you start:** this is an unofficial hobby port, not affiliated with Nintendo, with no guaranteed support. No game
 files, keys or built `.ipa` are shared here or in issues. It's been played on one phone (an
-iPhone Duo on iOS 27.1). You need a **paid Apple developer account** (step 4 explains why).
+iPhone Duo on iOS 27.1). The tested way to install it uses a **paid Apple developer account**; sideloading with a free
+Apple ID hasn't been tried (step 4).
 
 ## 1. Get the Mac ready (once)
 
@@ -71,10 +72,10 @@ then won't start on older phones.
 
 ## 4. Install it on your iPhone
 
-**Why a paid developer account:** the game expects 4 GB of memory at one fixed place, and iOS only gives an app that
-much address space with the *extended virtual addressing* capability. The app also asks for the *increased memory
-limit*. Free Apple IDs can't get either capability, so with a free Apple ID the app will most likely show a black
-screen and close.
+**What the app needs:** the game expects 4 GB of memory at one fixed place, and iOS only gives an app that much address
+space with the *extended virtual addressing* capability. The app also asks for the *increased memory limit*. Signing in
+Xcode with a paid developer account gives it both, and that's the tested way. Whether sideloading with a free Apple ID
+gets them hasn't been tested: try it, and if the app shows a black screen and closes, the capability is missing.
 
 ### With Xcode (tested)
 
@@ -95,10 +96,11 @@ Developer Mode; the phone restarts).
 
 The signature lasts a year. To renew it, run the same command again with the phone connected; your saves stay.
 
-### With Sideloadly or AltStore (not tested)
+### With Sideloadly, AltStore or SideStore (not tested)
 
 `dist/WindWakerHD.ipa` is unsigned, for sideloading tools, and it records the two capabilities it needs. Whether
-Sideloadly or AltStore pass them on when they sign it with your paid account **hasn't been tested**. If you try it and
+Sideloadly, AltStore or SideStore pass them on when they sign it, with a free Apple ID or a paid account, **hasn't
+been tested**. If you try it and
 the app opens a black screen and closes, the capabilities didn't make it: use the Xcode way above. If it works, an issue
 saying so would help others.
 

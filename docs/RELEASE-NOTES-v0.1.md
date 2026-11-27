@@ -23,8 +23,8 @@ brew install cmake ninja
 Every library is pinned and checked by SHA-256. With `wwhd-deps.tar` (if attached to this release) in the project
 folder, the build downloads nothing at all.
 
-The full guide is **[BUILDING.md](../BUILDING.md)**. **You need a paid Apple developer account**: the app needs two
-capabilities free Apple IDs can't grant. Signing it in Xcode is the tested way to install it.
+The full guide is **[BUILDING.md](../BUILDING.md)**. Signing it in Xcode with a paid
+Apple developer account is the tested way to install it; sideloading the `.ipa` (free or paid Apple ID) hasn't been tested.
 
 ### What's in it
 
@@ -38,7 +38,8 @@ capabilities free Apple IDs can't grant. Signing it in Xcode is the tested way t
 ### Known issues
 
 - Played on one real phone so far (iPhone Duo, iOS 27.1); the game's memory address was measured on it.
-- Installing the unsigned `.ipa` with Sideloadly or AltStore hasn't been tested; a free Apple ID won't work.
+- Sideloading the `.ipa` (Sideloadly, AltStore, SideStore; free or paid Apple ID) hasn't been tested. The app needs
+  *extended virtual addressing*; without it, it shows a black screen and closes.
 - 120 fps at 2× resolution dips in busy scenes; the phone gets warm at 2× (1.5× and 40/60 fps help).
 - No code mods, online mod list or story system on iOS: the app downloads nothing while it runs.
 
